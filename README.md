@@ -48,6 +48,7 @@
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1279-prime-arrangements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1279-prime-arrangements) |
+| [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
 | [1369-minimum-swaps-to-make-strings-equal](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1369-minimum-swaps-to-make-strings-equal) |
 | [1477-product-of-the-last-k-numbers](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1477-product-of-the-last-k-numbers) |
 | [1501-circle-and-rectangle-overlapping](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1501-circle-and-rectangle-overlapping) |
@@ -149,6 +150,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2134-maximize-the-confusion-of-an-exam](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2134-maximize-the-confusion-of-an-exam) |
 ## Sliding Window
@@ -264,4 +266,28 @@
 |  |
 | ------- |
 | [1477-product-of-the-last-k-numbers](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1477-product-of-the-last-k-numbers) |
+## Combinatorics
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
 <!---LeetCode Topics End-->
