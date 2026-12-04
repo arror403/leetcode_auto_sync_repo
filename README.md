@@ -86,6 +86,7 @@
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3811-reverse-degree-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3811-reverse-degree-of-a-string) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [4264-first-matching-character-from-both-ends](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4264-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -104,6 +105,7 @@
 | ------- |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [4264-first-matching-character-from-both-ends](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4264-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
