@@ -85,6 +85,7 @@
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3811-reverse-degree-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4264-first-matching-character-from-both-ends](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4264-first-matching-character-from-both-ends) |
 ## Greedy
@@ -186,6 +187,7 @@
 | [2361-calculate-digit-sum-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [3625-stone-removal-game](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Geometry
 |  |
 | ------- |
@@ -203,6 +205,7 @@
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
