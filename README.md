@@ -15,6 +15,7 @@
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1945-finding-the-users-active-minutes](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1945-finding-the-users-active-minutes) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2212-removing-minimum-and-maximum-from-array) |
+| [2342-minimum-average-difference](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2342-minimum-average-difference) |
 | [2689-rearranging-fruits](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2689-rearranging-fruits) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2844-sum-of-squares-of-special-elements) |
@@ -148,6 +149,7 @@
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2134-maximize-the-confusion-of-an-exam](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2134-maximize-the-confusion-of-an-exam) |
+| [2342-minimum-average-difference](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2342-minimum-average-difference) |
 | [3407-find-all-possible-stable-binary-arrays-ii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3407-find-all-possible-stable-binary-arrays-ii) |
 | [3644-minimum-positive-sum-subarray](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3644-minimum-positive-sum-subarray) |
 ## Binary Search
