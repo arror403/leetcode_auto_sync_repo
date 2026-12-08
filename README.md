@@ -29,6 +29,7 @@
 | [4041-climbing-stairs-ii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4041-climbing-stairs-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4105-smallest-unique-subarray](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4105-smallest-unique-subarray) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4258-construct-uniform-parity-array-ii) |
 | [4398-transform-array-using-pair-operations](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4398-transform-array-using-pair-operations) |
@@ -44,6 +45,7 @@
 | [3799-unique-3-digit-even-numbers](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3799-unique-3-digit-even-numbers) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4105-smallest-unique-subarray](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4105-smallest-unique-subarray) |
 ## Math
 |  |
 | ------- |
@@ -158,6 +160,7 @@
 | [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2134-maximize-the-confusion-of-an-exam](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2134-maximize-the-confusion-of-an-exam) |
+| [4105-smallest-unique-subarray](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4105-smallest-unique-subarray) |
 ## Sliding Window
 |  |
 | ------- |
@@ -297,4 +300,16 @@
 |  |
 | ------- |
 | [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
+## Rolling Hash
+|  |
+| ------- |
+| [4105-smallest-unique-subarray](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4105-smallest-unique-subarray) |
+## Suffix Array
+|  |
+| ------- |
+| [4105-smallest-unique-subarray](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4105-smallest-unique-subarray) |
+## Hash Function
+|  |
+| ------- |
+| [4105-smallest-unique-subarray](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4105-smallest-unique-subarray) |
 <!---LeetCode Topics End-->
