@@ -16,6 +16,7 @@
 | [1945-finding-the-users-active-minutes](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1945-finding-the-users-active-minutes) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2342-minimum-average-difference](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2342-minimum-average-difference) |
+| [2388-replace-elements-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2388-replace-elements-in-an-array) |
 | [2689-rearranging-fruits](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2689-rearranging-fruits) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2844-sum-of-squares-of-special-elements) |
@@ -40,6 +41,7 @@
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1945-finding-the-users-active-minutes](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1945-finding-the-users-active-minutes) |
+| [2388-replace-elements-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2388-replace-elements-in-an-array) |
 | [2689-rearranging-fruits](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2689-rearranging-fruits) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3799-unique-3-digit-even-numbers](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3799-unique-3-digit-even-numbers) |
@@ -190,6 +192,7 @@
 | ------- |
 | [0495-teemo-attacking](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0495-teemo-attacking) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2361-calculate-digit-sum-of-a-string) |
+| [2388-replace-elements-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2388-replace-elements-in-an-array) |
 | [3625-stone-removal-game](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3860-resulting-string-after-adjacent-removals) |
