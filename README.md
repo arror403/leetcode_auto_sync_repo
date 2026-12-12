@@ -30,6 +30,7 @@
 | [4041-climbing-stairs-ii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4041-climbing-stairs-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4105-smallest-unique-subarray) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4258-construct-uniform-parity-array-ii) |
@@ -61,6 +62,7 @@
 | [3625-stone-removal-game](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3625-stone-removal-game) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4226-check-digitorial-permutation](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4226-check-digitorial-permutation) |
 | [4245-count-commas-in-range](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4245-count-commas-in-range) |
@@ -106,6 +108,7 @@
 | [2706-minimum-score-by-changing-two-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -131,6 +134,7 @@
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
 | ------- |
