@@ -14,6 +14,7 @@
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1945-finding-the-users-active-minutes](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1945-finding-the-users-active-minutes) |
+| [2103-find-all-groups-of-farmland](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2103-find-all-groups-of-farmland) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2342-minimum-average-difference](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2342-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2388-replace-elements-in-an-array) |
@@ -183,6 +184,7 @@
 | ------- |
 | [0565-array-nesting](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0565-array-nesting) |
 | [1396-count-servers-that-communicate](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1396-count-servers-that-communicate) |
+| [2103-find-all-groups-of-farmland](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2103-find-all-groups-of-farmland) |
 | [2347-count-nodes-equal-to-average-of-subtree](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2347-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -243,6 +245,7 @@
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0301-remove-invalid-parentheses) |
 | [1396-count-servers-that-communicate](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1396-count-servers-that-communicate) |
+| [2103-find-all-groups-of-farmland](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2103-find-all-groups-of-farmland) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -271,6 +274,7 @@
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1396-count-servers-that-communicate) |
+| [2103-find-all-groups-of-farmland](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2103-find-all-groups-of-farmland) |
 ## Counting
 |  |
 | ------- |
