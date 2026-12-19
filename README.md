@@ -14,6 +14,7 @@
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1945-finding-the-users-active-minutes](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1945-finding-the-users-active-minutes) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2103-find-all-groups-of-farmland) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2342-minimum-average-difference](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2342-minimum-average-difference) |
@@ -88,6 +89,7 @@
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1954-replace-all-digits-with-characters](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1954-replace-all-digits-with-characters) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2134-maximize-the-confusion-of-an-exam](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2134-maximize-the-confusion-of-an-exam) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2361-calculate-digit-sum-of-a-string) |
@@ -114,6 +116,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4264-first-matching-character-from-both-ends](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4264-first-matching-character-from-both-ends) |
