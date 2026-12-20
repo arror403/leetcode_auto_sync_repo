@@ -17,6 +17,7 @@
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2103-find-all-groups-of-farmland) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2212-removing-minimum-and-maximum-from-array) |
+| [2227-sum-of-subarray-ranges](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2227-sum-of-subarray-ranges) |
 | [2342-minimum-average-difference](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2342-minimum-average-difference) |
 | [2388-replace-elements-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2388-replace-elements-in-an-array) |
 | [2689-rearranging-fruits](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2689-rearranging-fruits) |
@@ -223,6 +224,7 @@
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [2227-sum-of-subarray-ranges](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2227-sum-of-subarray-ranges) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -327,4 +329,8 @@
 |  |
 | ------- |
 | [4105-smallest-unique-subarray](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4105-smallest-unique-subarray) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2227-sum-of-subarray-ranges](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2227-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
