@@ -50,6 +50,7 @@
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3799-unique-3-digit-even-numbers](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3799-unique-3-digit-even-numbers) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4105-smallest-unique-subarray](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4105-smallest-unique-subarray) |
 ## Math
@@ -98,6 +99,7 @@
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3811-reverse-degree-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4264-first-matching-character-from-both-ends](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4264-first-matching-character-from-both-ends) |
 ## Greedy
@@ -111,6 +113,7 @@
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2689-rearranging-fruits](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2689-rearranging-fruits) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2706-minimum-score-by-changing-two-elements) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4084-maximize-sum-of-squares-of-digits) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
@@ -139,6 +142,7 @@
 | [2706-minimum-score-by-changing-two-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3847-minimum-swaps-to-sort-by-digit-sum](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3847-minimum-swaps-to-sort-by-digit-sum) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
@@ -284,6 +288,7 @@
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1396-count-servers-that-communicate) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4226-check-digitorial-permutation](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4226-check-digitorial-permutation) |
 ## Design
 |  |
