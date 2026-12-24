@@ -56,6 +56,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1279-prime-arrangements](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1279-prime-arrangements) |
 | [1307-ugly-number-iii](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1307-ugly-number-iii) |
@@ -266,6 +267,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0319-bulb-switcher) |
 | [4398-transform-array-using-pair-operations](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4398-transform-array-using-pair-operations) |
 ## Primality Test
 |  |
