@@ -84,6 +84,7 @@
 | [0678-valid-parenthesis-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0678-valid-parenthesis-string) |
 | [0886-score-of-parentheses](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0886-score-of-parentheses) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0957-minimum-add-to-make-parentheses-valid) |
+| [0961-long-pressed-name](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0961-long-pressed-name) |
 | [1078-remove-outermost-parentheses](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1078-remove-outermost-parentheses) |
 | [1208-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1208-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
@@ -121,6 +122,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0961-long-pressed-name](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/0961-long-pressed-name) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
