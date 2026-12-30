@@ -16,6 +16,7 @@
 | [1945-finding-the-users-active-minutes](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1945-finding-the-users-active-minutes) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2103-find-all-groups-of-farmland) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2227-sum-of-subarray-ranges](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2227-sum-of-subarray-ranges) |
 | [2342-minimum-average-difference](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2342-minimum-average-difference) |
@@ -45,6 +46,7 @@
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1945-finding-the-users-active-minutes](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1945-finding-the-users-active-minutes) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2388-replace-elements-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2388-replace-elements-in-an-array) |
 | [2689-rearranging-fruits](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2689-rearranging-fruits) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
@@ -95,6 +97,7 @@
 | [1954-replace-all-digits-with-characters](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1954-replace-all-digits-with-characters) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2134-maximize-the-confusion-of-an-exam](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2134-maximize-the-confusion-of-an-exam) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -292,6 +295,7 @@
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1396-count-servers-that-communicate) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4226-check-digitorial-permutation](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/4226-check-digitorial-permutation) |
 ## Design
