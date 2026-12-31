@@ -346,4 +346,8 @@
 |  |
 | ------- |
 | [2227-sum-of-subarray-ranges](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2227-sum-of-subarray-ranges) |
+## Graph Theory
+|  |
+| ------- |
+| [1916-find-center-of-star-graph](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1916-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
