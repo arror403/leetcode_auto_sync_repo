@@ -44,6 +44,7 @@
 | ------- |
 | [1760-check-array-formation-through-concatenation](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1760-check-array-formation-through-concatenation) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
+| [1904-second-largest-digit-in-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1904-second-largest-digit-in-a-string) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1945-finding-the-users-active-minutes](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1945-finding-the-users-active-minutes) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2163-kth-distinct-string-in-an-array) |
@@ -93,6 +94,7 @@
 | [1369-minimum-swaps-to-make-strings-equal](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1369-minimum-swaps-to-make-strings-equal) |
 | [1648-minimum-insertions-to-balance-a-parentheses-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1648-minimum-insertions-to-balance-a-parentheses-string) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [1904-second-largest-digit-in-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1904-second-largest-digit-in-a-string) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1954-replace-all-digits-with-characters](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/1954-replace-all-digits-with-characters) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/arror403/leetcode_auto_sync_repo/tree/master/2093-check-if-string-is-a-prefix-of-array) |
